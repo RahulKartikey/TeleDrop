@@ -25,7 +25,8 @@
 
 - **Direct On-Device Telegram Engine (TDLib)** — Browse your Channels, Groups, Forum Topics, and Saved Messages directly with your local on-device session (no third-party servers).
 - **Instant Seekable Video Streaming** — Stream MP4, MKV, and WebM lectures directly inside Media3 ExoPlayer while TDLib buffers bytes, with playback speed memory and resume positions per video.
-- **Fast Batch & Range Selection** — Select single files, Fill Range, or Select All in any channel/topic and queue 3 parallel downloads with smart auto-naming and organized `Movies/TeleDrop/`, `Pictures/TeleDrop/`, `Music/TeleDrop/`, and `Download/TeleDrop/` folders.
+- **Fast Batch & Range Selection** — Select single files, Fill Range, or Select All in any channel/topic and queue downloads sequentially with one-tap **Download Now**, smart auto-naming, and organized `Movies/TeleDrop/`, `Pictures/TeleDrop/`, `Music/TeleDrop/`, and `Download/TeleDrop/` folders.
+- **Smooth, Speed-Reactive Downloads** — Elastic adaptive buffering keeps large downloads moving smoothly with live `TURBO` / `HYPER` energy bars, sparkline graphs, steady ETAs, and screen-off `WifiLock` stability.
 - **Bulk Queue Controls** — One-tap **Pause All**, **Resume All**, and **Cancel All** controls in the Downloads queue for managing 100+ items effortlessly.
 - **Real Local Storage Delete & Native Sheets** — Delete downloaded files directly from device storage (only when still at their original location — moved files are left untouched) via sleek Light/Dark rounded bottom sheets, plus quick Share & Open.
 
