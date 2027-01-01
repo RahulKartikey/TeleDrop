@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/teledrop-banner.jpg" alt="TeleDrop — Stream. Batch. Drop." width="100%" />
+
 # TeleDrop
 
 **Fast, ultra-minimal native Android Telegram media downloader & stream player.**  
@@ -41,6 +43,6 @@
 
 <div align="center">
 
-Made with ❤️ by **[Rahul Kartikey](https://github.com/RahulKartikey)**
+<sub>Made with ♥ by <b><a href="https://github.com/RahulKartikey">Rahul Kartikey</a></b></sub>
 
 </div>
